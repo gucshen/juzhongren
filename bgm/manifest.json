@@ -1,0 +1,48 @@
+{
+  "format": "Ogg Vorbis (-q:a 4) 44.1kHz stereo",
+  "generatedBy": "scripts/gen-bgm.mjs → scripts/encode-bgm.mjs",
+  "tracks": [
+    {
+      "name": "title",
+      "file": "title.ogg",
+      "seconds": 160,
+      "bytes": 2172381
+    },
+    {
+      "name": "day",
+      "file": "day.ogg",
+      "seconds": 162,
+      "bytes": 2456063
+    },
+    {
+      "name": "night",
+      "file": "night.ogg",
+      "seconds": 158,
+      "bytes": 2075314
+    },
+    {
+      "name": "boss",
+      "file": "boss.ogg",
+      "seconds": 158,
+      "bytes": 2542556
+    },
+    {
+      "name": "ending",
+      "file": "ending.ogg",
+      "seconds": 156,
+      "bytes": 2230013
+    },
+    {
+      "name": "boss2",
+      "file": "boss2.ogg",
+      "seconds": 164,
+      "bytes": 2664156
+    },
+    {
+      "name": "defeat",
+      "file": "defeat.ogg",
+      "seconds": 96,
+      "bytes": 1310425
+    }
+  ]
+}
